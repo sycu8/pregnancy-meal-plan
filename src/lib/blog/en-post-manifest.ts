@@ -69,6 +69,7 @@ import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipE79ff4 from "../../
 import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipEa7da1 from "../../../content/blog/posts-en/common-vietnamese-dishes-in-pregnancy-what-to-keep-tweak-or-skip-ea7da1.json";
 import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFad2ee from "../../../content/blog/posts-en/common-vietnamese-dishes-in-pregnancy-what-to-keep-tweak-or-skip-fad2ee.json";
 import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFc2950 from "../../../content/blog/posts-en/common-vietnamese-dishes-in-pregnancy-what-to-keep-tweak-or-skip-fc2950.json";
+import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFe1bd7 from "../../../content/blog/posts-en/common-vietnamese-dishes-in-pregnancy-what-to-keep-tweak-or-skip-fe1bd7.json";
 import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkip from "../../../content/blog/posts-en/common-vietnamese-dishes-in-pregnancy-what-to-keep-tweak-or-skip.json";
 import daiThaoDuongThaiKyMoiBanTamCuaMeBauVi from "../../../content/blog/posts-en/dai-thao-duong-thai-ky-moi-ban-tam-cua-me-bau-vi.json";
 import dauHieuSayThaiCanLamGi from "../../../content/blog/posts-en/dau-hieu-say-thai-can-lam-gi.json";
@@ -574,6 +575,7 @@ import sucKhoeRangMiengKhiMangThai from "../../../content/blog/posts-en/suc-khoe
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis1181e0 from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-1181e0.json";
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis16bfbe from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-16bfbe.json";
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis24d4b0 from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-24d4b0.json";
+import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis2e69b4 from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-2e69b4.json";
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis362ae0 from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-362ae0.json";
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis36e4a4 from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-36e4a4.json";
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis438055 from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-438055.json";
@@ -720,6 +722,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipEa7da1,
   commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFad2ee,
   commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFc2950,
+  commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFe1bd7,
   commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkip,
   daiThaoDuongThaiKyMoiBanTamCuaMeBauVi,
   dauHieuSayThaiCanLamGi,
@@ -1225,6 +1228,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis1181e0,
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis16bfbe,
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis24d4b0,
+  sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis2e69b4,
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis362ae0,
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis36e4a4,
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysis438055,
