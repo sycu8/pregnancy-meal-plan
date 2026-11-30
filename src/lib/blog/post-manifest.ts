@@ -286,6 +286,7 @@ import internationalPantryStaplesForPregnancyNutritionA7e51d from "../../../cont
 import internationalPantryStaplesForPregnancyNutritionAdab96 from "../../../content/blog/posts/international-pantry-staples-for-pregnancy-nutrition-adab96.json";
 import internationalPantryStaplesForPregnancyNutritionC13fab from "../../../content/blog/posts/international-pantry-staples-for-pregnancy-nutrition-c13fab.json";
 import internationalPantryStaplesForPregnancyNutritionC3776b from "../../../content/blog/posts/international-pantry-staples-for-pregnancy-nutrition-c3776b.json";
+import internationalPantryStaplesForPregnancyNutritionC8813e from "../../../content/blog/posts/international-pantry-staples-for-pregnancy-nutrition-c8813e.json";
 import internationalPantryStaplesForPregnancyNutritionC99b59 from "../../../content/blog/posts/international-pantry-staples-for-pregnancy-nutrition-c99b59.json";
 import internationalPantryStaplesForPregnancyNutritionCb1bbe from "../../../content/blog/posts/international-pantry-staples-for-pregnancy-nutrition-cb1bbe.json";
 import internationalPantryStaplesForPregnancyNutritionCd8079 from "../../../content/blog/posts/international-pantry-staples-for-pregnancy-nutrition-cd8079.json";
@@ -555,6 +556,7 @@ import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30MinutesD8d736 from "../..
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30MinutesDacb5a from "../../../content/blog/posts/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-dacb5a.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30MinutesEc6349 from "../../../content/blog/posts/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-ec6349.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30MinutesFdac68 from "../../../content/blog/posts/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-fdac68.json";
+import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30MinutesFdb5af from "../../../content/blog/posts/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-fdb5af.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes from "../../../content/blog/posts/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes.json";
 import pregnancySnackIdeas from "../../../content/blog/posts/pregnancy-snack-ideas.json";
 import proteinVaCholineKhiMangThai from "../../../content/blog/posts/protein-va-choline-khi-mang-thai.json";
@@ -939,6 +941,7 @@ export const postManifest: BlogPost[] = [
   internationalPantryStaplesForPregnancyNutritionAdab96,
   internationalPantryStaplesForPregnancyNutritionC13fab,
   internationalPantryStaplesForPregnancyNutritionC3776b,
+  internationalPantryStaplesForPregnancyNutritionC8813e,
   internationalPantryStaplesForPregnancyNutritionC99b59,
   internationalPantryStaplesForPregnancyNutritionCb1bbe,
   internationalPantryStaplesForPregnancyNutritionCd8079,
@@ -1208,6 +1211,7 @@ export const postManifest: BlogPost[] = [
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30MinutesDacb5a,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30MinutesEc6349,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30MinutesFdac68,
+  pregnancyRecipesIronAndFolateBowlsYouCanCookIn30MinutesFdb5af,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes,
   pregnancySnackIdeas,
   proteinVaCholineKhiMangThai,
