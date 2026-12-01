@@ -292,6 +292,7 @@ import internationalPantryStaplesForPregnancyNutritionCb1bbe from "../../../cont
 import internationalPantryStaplesForPregnancyNutritionCd8079 from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-cd8079.json";
 import internationalPantryStaplesForPregnancyNutritionD125e7 from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-d125e7.json";
 import internationalPantryStaplesForPregnancyNutritionD53818 from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-d53818.json";
+import internationalPantryStaplesForPregnancyNutritionD645d1 from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-d645d1.json";
 import internationalPantryStaplesForPregnancyNutritionD7153d from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-d7153d.json";
 import internationalPantryStaplesForPregnancyNutritionDf1497 from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-df1497.json";
 import internationalPantryStaplesForPregnancyNutritionE1e296 from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-e1e296.json";
@@ -518,6 +519,7 @@ import pregnancyFoodSafetyAnalysisSushiSaladsBbqAndCheeseBoards from "../../../c
 import pregnancyNutritionNutsToAvoidDuringPregnancy from "../../../content/blog/posts-en/pregnancy-nutrition-nuts-to-avoid-during-pregnancy.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes08eb3a from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-08eb3a.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes0e5800 from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-0e5800.json";
+import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes287628 from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-287628.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes288a00 from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-288a00.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes28f238 from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-28f238.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes295912 from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-295912.json";
@@ -947,6 +949,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   internationalPantryStaplesForPregnancyNutritionCd8079,
   internationalPantryStaplesForPregnancyNutritionD125e7,
   internationalPantryStaplesForPregnancyNutritionD53818,
+  internationalPantryStaplesForPregnancyNutritionD645d1,
   internationalPantryStaplesForPregnancyNutritionD7153d,
   internationalPantryStaplesForPregnancyNutritionDf1497,
   internationalPantryStaplesForPregnancyNutritionE1e296,
@@ -1173,6 +1176,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   pregnancyNutritionNutsToAvoidDuringPregnancy,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes08eb3a,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes0e5800,
+  pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes287628,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes288a00,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes28f238,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes295912,
