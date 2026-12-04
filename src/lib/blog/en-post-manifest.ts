@@ -90,6 +90,7 @@ import deliciousWeeknightPregnancyMenus5CookOnceRecipes684b5b from "../../../con
 import deliciousWeeknightPregnancyMenus5CookOnceRecipes6e3799 from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-6e3799.json";
 import deliciousWeeknightPregnancyMenus5CookOnceRecipes76f768 from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-76f768.json";
 import deliciousWeeknightPregnancyMenus5CookOnceRecipes8adaae from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-8adaae.json";
+import deliciousWeeknightPregnancyMenus5CookOnceRecipes95fba7 from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-95fba7.json";
 import deliciousWeeknightPregnancyMenus5CookOnceRecipes96c88b from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-96c88b.json";
 import deliciousWeeknightPregnancyMenus5CookOnceRecipes9ca56b from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-9ca56b.json";
 import deliciousWeeknightPregnancyMenus5CookOnceRecipesAe8e9b from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-ae8e9b.json";
@@ -384,6 +385,7 @@ import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks87deb1 from "../../../con
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks888fe5 from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-888fe5.json";
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks965412 from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-965412.json";
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks9660a3 from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-9660a3.json";
+import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks96d541 from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-96d541.json";
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks9a2ccd from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-9a2ccd.json";
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeksA50f09 from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-a50f09.json";
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeksA55f4c from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-a55f4c.json";
@@ -753,6 +755,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   deliciousWeeknightPregnancyMenus5CookOnceRecipes6e3799,
   deliciousWeeknightPregnancyMenus5CookOnceRecipes76f768,
   deliciousWeeknightPregnancyMenus5CookOnceRecipes8adaae,
+  deliciousWeeknightPregnancyMenus5CookOnceRecipes95fba7,
   deliciousWeeknightPregnancyMenus5CookOnceRecipes96c88b,
   deliciousWeeknightPregnancyMenus5CookOnceRecipes9ca56b,
   deliciousWeeknightPregnancyMenus5CookOnceRecipesAe8e9b,
@@ -1047,6 +1050,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks888fe5,
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks965412,
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks9660a3,
+  n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks96d541,
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks9a2ccd,
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeksA50f09,
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeksA55f4c,
