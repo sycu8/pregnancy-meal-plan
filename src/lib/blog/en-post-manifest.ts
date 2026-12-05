@@ -110,6 +110,7 @@ import dinhDuongTre1224Thang from "../../../content/blog/posts-en/dinh-duong-tre
 import dungNhauDongLanhSauSinh from "../../../content/blog/posts-en/dung-nhau-dong-lanh-sau-sinh.json";
 import firstTrimesterNutritionChecklistFolateIronAndSaferFoods04932f from "../../../content/blog/posts-en/first-trimester-nutrition-checklist-folate-iron-and-safer-foods-04932f.json";
 import firstTrimesterNutritionChecklistFolateIronAndSaferFoods0a50ca from "../../../content/blog/posts-en/first-trimester-nutrition-checklist-folate-iron-and-safer-foods-0a50ca.json";
+import firstTrimesterNutritionChecklistFolateIronAndSaferFoods0adc61 from "../../../content/blog/posts-en/first-trimester-nutrition-checklist-folate-iron-and-safer-foods-0adc61.json";
 import firstTrimesterNutritionChecklistFolateIronAndSaferFoods0ba5d6 from "../../../content/blog/posts-en/first-trimester-nutrition-checklist-folate-iron-and-safer-foods-0ba5d6.json";
 import firstTrimesterNutritionChecklistFolateIronAndSaferFoods1ea0ee from "../../../content/blog/posts-en/first-trimester-nutrition-checklist-folate-iron-and-safer-foods-1ea0ee.json";
 import firstTrimesterNutritionChecklistFolateIronAndSaferFoods1ea39c from "../../../content/blog/posts-en/first-trimester-nutrition-checklist-folate-iron-and-safer-foods-1ea39c.json";
@@ -361,6 +362,7 @@ import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks15f1e6 from "../../../con
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks16bc50 from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-16bc50.json";
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks16ec2f from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-16ec2f.json";
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks18e6f2 from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-18e6f2.json";
+import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks1e8f72 from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-1e8f72.json";
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks2088bc from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-2088bc.json";
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks20fe9f from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-20fe9f.json";
 import n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks362648 from "../../../content/blog/posts-en/n-7-day-pregnancy-meal-plan-balanced-plates-for-busy-weeks-362648.json";
@@ -775,6 +777,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   dungNhauDongLanhSauSinh,
   firstTrimesterNutritionChecklistFolateIronAndSaferFoods04932f,
   firstTrimesterNutritionChecklistFolateIronAndSaferFoods0a50ca,
+  firstTrimesterNutritionChecklistFolateIronAndSaferFoods0adc61,
   firstTrimesterNutritionChecklistFolateIronAndSaferFoods0ba5d6,
   firstTrimesterNutritionChecklistFolateIronAndSaferFoods1ea0ee,
   firstTrimesterNutritionChecklistFolateIronAndSaferFoods1ea39c,
@@ -1026,6 +1029,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks16bc50,
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks16ec2f,
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks18e6f2,
+  n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks1e8f72,
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks2088bc,
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks20fe9f,
   n7DayPregnancyMealPlanBalancedPlatesForBusyWeeks362648,
