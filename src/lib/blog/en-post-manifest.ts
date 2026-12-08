@@ -195,6 +195,7 @@ import foodsToLimitOrCookThoroughlyDuringPregnancy5f9817 from "../../../content/
 import foodsToLimitOrCookThoroughlyDuringPregnancy7053df from "../../../content/blog/posts-en/foods-to-limit-or-cook-thoroughly-during-pregnancy-7053df.json";
 import foodsToLimitOrCookThoroughlyDuringPregnancy721dca from "../../../content/blog/posts-en/foods-to-limit-or-cook-thoroughly-during-pregnancy-721dca.json";
 import foodsToLimitOrCookThoroughlyDuringPregnancy8467db from "../../../content/blog/posts-en/foods-to-limit-or-cook-thoroughly-during-pregnancy-8467db.json";
+import foodsToLimitOrCookThoroughlyDuringPregnancy9010d9 from "../../../content/blog/posts-en/foods-to-limit-or-cook-thoroughly-during-pregnancy-9010d9.json";
 import foodsToLimitOrCookThoroughlyDuringPregnancy929948 from "../../../content/blog/posts-en/foods-to-limit-or-cook-thoroughly-during-pregnancy-929948.json";
 import foodsToLimitOrCookThoroughlyDuringPregnancy9767c7 from "../../../content/blog/posts-en/foods-to-limit-or-cook-thoroughly-during-pregnancy-9767c7.json";
 import foodsToLimitOrCookThoroughlyDuringPregnancy97f4ee from "../../../content/blog/posts-en/foods-to-limit-or-cook-thoroughly-during-pregnancy-97f4ee.json";
@@ -246,6 +247,7 @@ import gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiber97a4e3 from "../.
 import gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberA42bb0 from "../../../content/blog/posts-en/gestational-diabetes-meal-ideas-balanced-carbs-protein-and-fiber-a42bb0.json";
 import gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberA8433b from "../../../content/blog/posts-en/gestational-diabetes-meal-ideas-balanced-carbs-protein-and-fiber-a8433b.json";
 import gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberA8d364 from "../../../content/blog/posts-en/gestational-diabetes-meal-ideas-balanced-carbs-protein-and-fiber-a8d364.json";
+import gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberAcbfc6 from "../../../content/blog/posts-en/gestational-diabetes-meal-ideas-balanced-carbs-protein-and-fiber-acbfc6.json";
 import gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberB14e79 from "../../../content/blog/posts-en/gestational-diabetes-meal-ideas-balanced-carbs-protein-and-fiber-b14e79.json";
 import gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberB465ff from "../../../content/blog/posts-en/gestational-diabetes-meal-ideas-balanced-carbs-protein-and-fiber-b465ff.json";
 import gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberB5f73f from "../../../content/blog/posts-en/gestational-diabetes-meal-ideas-balanced-carbs-protein-and-fiber-b5f73f.json";
@@ -866,6 +868,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   foodsToLimitOrCookThoroughlyDuringPregnancy7053df,
   foodsToLimitOrCookThoroughlyDuringPregnancy721dca,
   foodsToLimitOrCookThoroughlyDuringPregnancy8467db,
+  foodsToLimitOrCookThoroughlyDuringPregnancy9010d9,
   foodsToLimitOrCookThoroughlyDuringPregnancy929948,
   foodsToLimitOrCookThoroughlyDuringPregnancy9767c7,
   foodsToLimitOrCookThoroughlyDuringPregnancy97f4ee,
@@ -917,6 +920,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberA42bb0,
   gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberA8433b,
   gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberA8d364,
+  gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberAcbfc6,
   gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberB14e79,
   gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberB465ff,
   gestationalDiabetesMealIdeasBalancedCarbsProteinAndFiberB5f73f,
