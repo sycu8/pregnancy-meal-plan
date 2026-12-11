@@ -70,6 +70,7 @@ import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipEa7da1 from "../../
 import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFad2ee from "../../../content/blog/posts-en/common-vietnamese-dishes-in-pregnancy-what-to-keep-tweak-or-skip-fad2ee.json";
 import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFc2950 from "../../../content/blog/posts-en/common-vietnamese-dishes-in-pregnancy-what-to-keep-tweak-or-skip-fc2950.json";
 import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFe1bd7 from "../../../content/blog/posts-en/common-vietnamese-dishes-in-pregnancy-what-to-keep-tweak-or-skip-fe1bd7.json";
+import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFfec17 from "../../../content/blog/posts-en/common-vietnamese-dishes-in-pregnancy-what-to-keep-tweak-or-skip-ffec17.json";
 import commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkip from "../../../content/blog/posts-en/common-vietnamese-dishes-in-pregnancy-what-to-keep-tweak-or-skip.json";
 import daiThaoDuongThaiKyMoiBanTamCuaMeBauVi from "../../../content/blog/posts-en/dai-thao-duong-thai-ky-moi-ban-tam-cua-me-bau-vi.json";
 import dauHieuSayThaiCanLamGi from "../../../content/blog/posts-en/dau-hieu-say-thai-can-lam-gi.json";
@@ -747,6 +748,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFad2ee,
   commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFc2950,
   commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFe1bd7,
+  commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkipFfec17,
   commonVietnameseDishesInPregnancyWhatToKeepTweakOrSkip,
   daiThaoDuongThaiKyMoiBanTamCuaMeBauVi,
   dauHieuSayThaiCanLamGi,
