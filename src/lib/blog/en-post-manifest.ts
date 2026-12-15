@@ -305,6 +305,7 @@ import internationalPantryStaplesForPregnancyNutritionC99b59 from "../../../cont
 import internationalPantryStaplesForPregnancyNutritionCb1bbe from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-cb1bbe.json";
 import internationalPantryStaplesForPregnancyNutritionCd8079 from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-cd8079.json";
 import internationalPantryStaplesForPregnancyNutritionD125e7 from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-d125e7.json";
+import internationalPantryStaplesForPregnancyNutritionD2a206 from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-d2a206.json";
 import internationalPantryStaplesForPregnancyNutritionD53818 from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-d53818.json";
 import internationalPantryStaplesForPregnancyNutritionD645d1 from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-d645d1.json";
 import internationalPantryStaplesForPregnancyNutritionD7153d from "../../../content/blog/posts-en/international-pantry-staples-for-pregnancy-nutrition-d7153d.json";
@@ -632,6 +633,7 @@ import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisDb9e7f from "../.
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisDcc1db from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-dcc1db.json";
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisE1968f from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-e1968f.json";
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisE58a4e from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-e58a4e.json";
+import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisE887d5 from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-e887d5.json";
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisEdd612 from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-edd612.json";
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisEdeac4 from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-edeac4.json";
 import sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisF9ed99 from "../../../content/blog/posts-en/sushi-salads-bbq-and-cheese-boards-pregnancy-food-safety-analysis-f9ed99.json";
@@ -989,6 +991,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   internationalPantryStaplesForPregnancyNutritionCb1bbe,
   internationalPantryStaplesForPregnancyNutritionCd8079,
   internationalPantryStaplesForPregnancyNutritionD125e7,
+  internationalPantryStaplesForPregnancyNutritionD2a206,
   internationalPantryStaplesForPregnancyNutritionD53818,
   internationalPantryStaplesForPregnancyNutritionD645d1,
   internationalPantryStaplesForPregnancyNutritionD7153d,
@@ -1316,6 +1319,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisDcc1db,
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisE1968f,
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisE58a4e,
+  sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisE887d5,
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisEdd612,
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisEdeac4,
   sushiSaladsBbqAndCheeseBoardsPregnancyFoodSafetyAnalysisF9ed99,
