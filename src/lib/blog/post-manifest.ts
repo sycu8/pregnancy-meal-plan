@@ -276,6 +276,7 @@ import hoiChungOngCoTayKhiMangThai from "../../../content/blog/posts/hoi-chung-o
 import hoiPhucSauSinhMo from "../../../content/blog/posts/hoi-phuc-sau-sinh-mo.json";
 import howToRelievePostpartumBackPain from "../../../content/blog/posts/how-to-relieve-postpartum-back-pain.json";
 import hutSuaMeDungCach from "../../../content/blog/posts/hut-sua-me-dung-cach.json";
+import internationalPantryStaplesForAHealthyPregnancy from "../../../content/blog/posts/international-pantry-staples-for-a-healthy-pregnancy.json";
 import internationalPantryStaplesForPregnancyNutrition0eb802 from "../../../content/blog/posts/international-pantry-staples-for-pregnancy-nutrition-0eb802.json";
 import internationalPantryStaplesForPregnancyNutrition10bda5 from "../../../content/blog/posts/international-pantry-staples-for-pregnancy-nutrition-10bda5.json";
 import internationalPantryStaplesForPregnancyNutrition16e463 from "../../../content/blog/posts/international-pantry-staples-for-pregnancy-nutrition-16e463.json";
@@ -544,6 +545,7 @@ import pregnancyFoodSafetyAnalysisSushiSaladsBbqAndCheeseBoards from "../../../c
 import pregnancyNutritionNutsToAvoidDuringPregnancy from "../../../content/blog/posts/pregnancy-nutrition-nuts-to-avoid-during-pregnancy.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes08eb3a from "../../../content/blog/posts/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-08eb3a.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes0e5800 from "../../../content/blog/posts/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-0e5800.json";
+import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes24c5e0 from "../../../content/blog/posts/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-24c5e0.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes287628 from "../../../content/blog/posts/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-287628.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes288a00 from "../../../content/blog/posts/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-288a00.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes28f238 from "../../../content/blog/posts/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-28f238.json";
@@ -962,6 +964,7 @@ export const postManifest: BlogPost[] = [
   hoiPhucSauSinhMo,
   howToRelievePostpartumBackPain,
   hutSuaMeDungCach,
+  internationalPantryStaplesForAHealthyPregnancy,
   internationalPantryStaplesForPregnancyNutrition0eb802,
   internationalPantryStaplesForPregnancyNutrition10bda5,
   internationalPantryStaplesForPregnancyNutrition16e463,
@@ -1230,6 +1233,7 @@ export const postManifest: BlogPost[] = [
   pregnancyNutritionNutsToAvoidDuringPregnancy,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes08eb3a,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes0e5800,
+  pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes24c5e0,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes287628,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes288a00,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes28f238,
