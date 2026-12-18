@@ -90,6 +90,7 @@ import deliciousWeeknightPregnancyMenus5CookOnceRecipes2aca69 from "../../../con
 import deliciousWeeknightPregnancyMenus5CookOnceRecipes4cdc70 from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-4cdc70.json";
 import deliciousWeeknightPregnancyMenus5CookOnceRecipes4f45ea from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-4f45ea.json";
 import deliciousWeeknightPregnancyMenus5CookOnceRecipes520654 from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-520654.json";
+import deliciousWeeknightPregnancyMenus5CookOnceRecipes6597d4 from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-6597d4.json";
 import deliciousWeeknightPregnancyMenus5CookOnceRecipes684b5b from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-684b5b.json";
 import deliciousWeeknightPregnancyMenus5CookOnceRecipes6e3799 from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-6e3799.json";
 import deliciousWeeknightPregnancyMenus5CookOnceRecipes76f768 from "../../../content/blog/posts-en/delicious-weeknight-pregnancy-menus-5-cook-once-recipes-76f768.json";
@@ -560,6 +561,7 @@ import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes33d275 from "../..
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes351faa from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-351faa.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes398912 from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-398912.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes4d0df6 from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-4d0df6.json";
+import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes50d0e1 from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-50d0e1.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes53f036 from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-53f036.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes58da21 from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-58da21.json";
 import pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes5c60bf from "../../../content/blog/posts-en/pregnancy-recipes-iron-and-folate-bowls-you-can-cook-in-30-minutes-5c60bf.json";
@@ -784,6 +786,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   deliciousWeeknightPregnancyMenus5CookOnceRecipes4cdc70,
   deliciousWeeknightPregnancyMenus5CookOnceRecipes4f45ea,
   deliciousWeeknightPregnancyMenus5CookOnceRecipes520654,
+  deliciousWeeknightPregnancyMenus5CookOnceRecipes6597d4,
   deliciousWeeknightPregnancyMenus5CookOnceRecipes684b5b,
   deliciousWeeknightPregnancyMenus5CookOnceRecipes6e3799,
   deliciousWeeknightPregnancyMenus5CookOnceRecipes76f768,
@@ -1254,6 +1257,7 @@ export const enTranslationManifest: BlogPostTranslation[] = [
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes351faa,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes398912,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes4d0df6,
+  pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes50d0e1,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes53f036,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes58da21,
   pregnancyRecipesIronAndFolateBowlsYouCanCookIn30Minutes5c60bf,
